@@ -1,0 +1,6 @@
+{
+  "name": "SportSync",
+  "description": "Multi-camera sports capture coordinator and synchronization system.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
